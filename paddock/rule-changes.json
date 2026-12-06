@@ -1,0 +1,58 @@
+{
+    "version": 1,
+    "season": 2027,
+    "changes": [
+        {
+            "id": "2027-power-split",
+            "category": "powerUnit",
+            "title": {
+                "en": "More power from the engine",
+                "da": "Mere kraft fra motoren"
+            },
+            "detail": {
+                "en": "The split between combustion engine and electric power moves to 58/42 in favour of the engine, with 60/40 planned for 2028. It answers drivers’ complaints about energy management in 2026.",
+                "da": "Fordelingen mellem forbrændingsmotor og elkraft ændres til 58/42 i motorens favør, og 60/40 er planlagt for 2028. Det er et svar på kørernes kritik af energistyringen i 2026."
+            },
+            "source": "https://www.motorsport.com/f1/news/f1-revisits-wet-weather-boost-mode-as-fia-ratifies-rule-changes/10832642/"
+        },
+        {
+            "id": "2027-race-distance",
+            "category": "sporting",
+            "title": {
+                "en": "Fewer laps at selected circuits",
+                "da": "Færre omgange på udvalgte baner"
+            },
+            "detail": {
+                "en": "Reconnaissance laps before the start are limited at selected circuits such as Monza, and races can be shortened by one or two laps if needed, so the new energy rules work without new hardware.",
+                "da": "Omgangene til startgriddet begrænses på udvalgte baner som Monza, og løb kan forkortes med en eller to omgange efter behov, så de nye energiregler virker uden ny hardware."
+            },
+            "source": "https://www.motorsport.com/f1/news/f1-revisits-wet-weather-boost-mode-as-fia-ratifies-rule-changes/10832642/"
+        },
+        {
+            "id": "2027-testing",
+            "category": "sporting",
+            "title": {
+                "en": "Four days of pre-season testing",
+                "da": "Fire testdage før sæsonen"
+            },
+            "detail": {
+                "en": "Pre-season testing grows from three to four days because the current cars are so complex.",
+                "da": "Testen før sæsonen udvides fra tre til fire dage, fordi de nuværende biler er så komplekse."
+            },
+            "source": "https://www.formula1.com/en/latest/article/fias-wmsc-ratifies-f1-regulatory-changes-for-2027-and-2028.ACyRcPvBKo8LRiOleCSJU"
+        },
+        {
+            "id": "2027-cost-cap-segregation",
+            "category": "financial",
+            "title": {
+                "en": "F1 work kept apart from other projects",
+                "da": "F1-arbejde holdes adskilt fra andre projekter"
+            },
+            "detail": {
+                "en": "Teams must separate their F1 staff, facilities and IT from other projects, so the budget cap can’t be dodged. Staff moving from other projects to F1 sit out three months first.",
+                "da": "Holdene skal adskille F1-ansatte, faciliteter og IT fra andre projekter, så budgetloftet ikke kan omgås. Ansatte, der skifter fra andre projekter til F1, skal først holde tre måneders karantæne."
+            },
+            "source": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_f_operational_-_iss_01_-_2026-10-19.pdf"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "version": 2,
+    "contracts": [
+        { "driver": "max-verstappen", "team": "red-bull", "through": 2030, "status": "signed" },
+        { "driver": "isack-hadjar", "team": "red-bull", "through": 2027, "status": "signed" },
+        { "driver": "george-russell", "team": "mercedes", "through": 2027, "status": "signed" },
+        { "driver": "kimi-antonelli", "team": "mercedes", "through": 2027, "status": "signed" },
+        { "driver": "lando-norris", "team": "mclaren", "through": 2027, "status": "signed" },
+        { "driver": "oscar-piastri", "team": "mclaren", "through": 2027, "status": "signed" },
+        { "driver": "charles-leclerc", "team": "ferrari", "through": 2027, "status": "signed" },
+        { "driver": "lewis-hamilton", "team": "ferrari", "through": 2027, "status": "signed" },
+        { "driver": "alexander-albon", "team": "williams", "through": 2027, "status": "signed" },
+        { "driver": "carlos-sainz-jr", "team": "williams", "through": 2027, "status": "signed" },
+        { "driver": "fernando-alonso", "team": "aston-martin", "through": 2027, "status": "signed" },
+        { "driver": "lance-stroll", "team": "aston-martin", "through": 2027, "status": "signed" },
+        { "driver": "nico-hulkenberg", "team": "audi", "through": 2027, "status": "signed" },
+        { "driver": "gabriel-bortoleto", "team": "audi", "through": 2027, "status": "signed" },
+        { "driver": "pierre-gasly", "team": "alpine", "through": 2028, "status": "signed" },
+        { "driver": "franco-colapinto", "team": "alpine", "through": 2027, "status": "signed" },
+        { "driver": "sergio-perez", "team": "cadillac", "through": 2027, "status": "signed" },
+        { "driver": "valtteri-bottas", "team": "cadillac", "through": 2027, "status": "signed" },
+        { "driver": "rafael-camara", "team": "haas", "through": 2027, "status": "signed" },
+        { "driver": "oliver-bearman", "team": "haas", "through": 2027, "status": "option" }
+    ],
+    "prospects": [
+        { "id": "rafael-camara", "firstName": "Rafael", "lastName": "Câmara", "countryCode": "BR" }
+    ]
+}

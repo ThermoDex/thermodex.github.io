@@ -1,5 +1,5 @@
 {
-    "version": 1,
+    "version": 2,
     "sources": [
         {
             "id": "formula1",
@@ -178,13 +178,6 @@
             "tier": 4,
             "homepage": "https://www.f1oversteer.com",
             "feeds": ["https://www.f1oversteer.com/feed/"]
-        },
-        {
-            "id": "sportskeeda",
-            "name": "Sportskeeda",
-            "tier": 4,
-            "homepage": "https://www.sportskeeda.com/f1",
-            "feeds": ["https://www.sportskeeda.com/feed/f1"]
         },
         {
             "id": "essentiallysports",
